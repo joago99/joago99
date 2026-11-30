@@ -24,8 +24,10 @@ I turn data into decisions: budgeting, forecasting and cost control + BI (Power 
 | Proyecto · Project | Qué resuelve · What it solves | Stack |
 |---|---|---|
 | [radar-cobranza](https://github.com/joago99/radar-cobranza) | Tablero de cobranza: aging, DSO, ranking de deudores y recordatorios desde CSV/XLSX · Collections dashboard: aging, DSO, debtor ranking, reminders from CSV/XLSX | Python (stdlib) |
+| [csm-health-engine](https://github.com/joago99/csm-health-engine) | Motor de health score para customer success: riesgo de churn, tiering, NRR/GRR y dashboard · CS health score engine: churn risk, tiering, NRR/GRR and dashboard | Python |
 | [capsuladata](https://github.com/joago99/capsuladata) | Storytelling con datos: comparativa económica de Chile por período presidencial · Data storytelling of Chile's economy by presidential term | HTML/JS, Chart.js |
 | [latam-finance-api](https://github.com/joago99/latam-finance-api) | API de datos macroeconómicos de Chile (FastAPI + BCCh) · Chile macroeconomic data API | FastAPI, Python |
+| [cotizador-planos](https://github.com/joago99/cotizador-planos) | Pipeline CAD/PDF → datos → recomendación de bomba de hormigón · CAD/PDF → data → pump recommendation | Python |
 | [portal-almendros](https://github.com/joago99/portal-almendros) | Portal de clientes para constructora: auth, roles, avance de obra en producción · Customer portal: auth, roles, construction progress tracking | PHP 8, SQLite |
 | [los-almendros-web](https://github.com/joago99/los-almendros-web) | Sitio web estático en producción con SEO, sitemap y JSON-LD · Static production site with SEO, sitemap, JSON-LD | HTML, Tailwind |
 | [falcon-analytics-football-drone-viz](https://github.com/joago99/falcon-analytics-football-drone-viz) | Analítica de fútbol amateur 100% local desde video de dron · Local drone football analytics | Python, YOLOv8 |
